@@ -1,13 +1,13 @@
 [**HOME**](Home) » [**Model parameterization**](Parameterization)
 
-** Membrane properties **
+**Membrane properties**
 
 - Diffusivity 
 - Sorption
 
-** Gas diffusion layer ** 
+**Gas diffusion layer** 
 
-** Catalyst layer ** 
+**Catalyst layer** 
 
-** Evaporation/condensation ** 
+**Evaporation/condensation** 
 
