@@ -1,6 +1,6 @@
 Welcome to the PEMFC-Forum wiki!
 
-|   ISOMORPH             |  About PEMFC models              | Model parameterization forum       | 
+|   ISOMORPH             |  About PEMFC models              | Forum       | 
 |----------------------------|---------------------------------|-------------------------------|
 | [Isomorph website][website] | [Overview of PEMFC models](PEMFC_overview) | [Discussion forum about model parameterization](Parameterization) |
 | Introducing Isomorph - Overview of products | About this community forum and how to contribute | Discussion forum |
